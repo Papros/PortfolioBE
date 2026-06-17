@@ -1,0 +1,30 @@
+### Get all challenges
+GET http://localhost:8080/api/challenges
+
+### Get challenge by id
+GET http://localhost:8080/api/challenges/1
+
+### Create challenge
+POST http://localhost:8080/api/challenges
+Content-Type: application/json
+
+{
+  "title": "Double every value",
+  "subtitle": "Wybierz operator który mnoży każdą emitowaną wartość przez 2.",
+  "mode": "pick-operator",
+  "data": "{\"sourceStreams\": [], \"pipe\": [], \"outputStream\": {}}"
+}
+
+### Update challenge
+PUT http://localhost:8080/api/challenges/1
+Content-Type: application/json
+
+{
+  "title": "Updated title",
+  "subtitle": "Updated subtitle",
+  "mode": "pick-operator",
+  "data": "{\"sourceStreams\": [], \"pipe\": [], \"outputStream\": {}}"
+}
+
+### Delete challenge
+DELETE http://localhost:8080/api/challenges/1
